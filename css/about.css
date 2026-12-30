@@ -1,0 +1,582 @@
+
+/* ==========================================
+   ABOUT PAGE HERO BANNER
+========================================== */
+
+.about-hero {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #071b59;
+    line-height: 0;
+}
+
+.about-hero-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: center;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+
+/* ==========================================
+   WEBSITE HEADER
+========================================== */
+
+.site-header {
+    position: relative;
+    z-index: 1000;
+    width: 100%;
+    background: #ffffff;
+}
+
+.header-container {
+    width: min(1200px, 96%);
+    min-height: 100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.site-logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.site-logo img {
+    display: block;
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+}
+
+.main-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+}
+
+.main-navigation > a,
+.dropdown-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 12px 0;
+    color: #172033;
+    font-size: 15px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.main-navigation a:hover,
+.main-navigation a.active {
+    color: #bd8c18;
+}
+
+.navigation-dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 180px;
+    padding: 8px 0;
+    background: #ffffff;
+    border: 1px solid #ead9aa;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.navigation-dropdown:hover .dropdown-menu,
+.navigation-dropdown:focus-within .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 10px 16px;
+    color: #172033;
+    text-decoration: none;
+}
+
+.dropdown-menu a:hover {
+    background: #fff7e5;
+}
+
+.mobile-menu-toggle {
+    display: none;
+    padding: 10px;
+    border: 0;
+    background: transparent;
+    color: #102e69;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+
+/* ==========================================
+   GOLD RATE BAR
+========================================== */
+
+.gold-rate-bar {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: center;
+    width: 100%;
+    min-height: 58px;
+    padding: 8px 3%;
+    background: #123d88;
+    color: #ffffff;
+    border-bottom: 2px solid #d9b43b;
+}
+
+.gold-rate-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 0 10px;
+    text-align: center;
+    border-right: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.gold-rate-item:last-child {
+    border-right: 0;
+}
+
+.rate-label {
+    color: #ffd84d;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.gold-rate-item strong {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+
+/* ==========================================
+   LEADERSHIP SECTION
+========================================== */
+
+.management-section {
+    padding: 80px 24px;
+    background: #fffdf7;
+    color: #26364a;
+}
+
+.management-section .container {
+    width: min(1400px, 100%);
+    margin: 0 auto;
+}
+
+.management-header {
+    max-width: 900px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.section-tag {
+    display: inline-block;
+    padding: 14px 30px;
+    margin-bottom: 20px;
+    border-radius: 30px;
+    background: linear-gradient(120deg, #d8af31, #f5df91);
+    color: #102d68;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.management-header h1 {
+    margin: 0 0 18px;
+    color: #27364b;
+    font-size: clamp(30px, 3vw, 44px);
+    line-height: 1.25;
+}
+
+.management-subtitle {
+    display: block;
+    margin-top: 10px;
+    color: #bd8c18;
+    font-size: 0.75em;
+}
+
+.management-intro {
+    margin: 15px 0 0;
+    color: #596579;
+    font-size: 20px;
+    line-height: 1.7;
+}
+
+.management-content {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(260px, 1fr);
+    gap: 35px;
+    align-items: start;
+}
+
+.management-details {
+    min-width: 0;
+}
+
+.management-details > p {
+    margin: 0 0 24px;
+    padding: 25px 30px;
+    border: 1px solid #eee4cc;
+    border-radius: 15px;
+    background: #ffffff;
+    color: #455267;
+    font-size: 17px;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+.management-details strong {
+    color: #102f6d;
+}
+
+.management-highlight {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 30px;
+    padding: 32px;
+    border: 1px solid #ead8a3;
+    border-left: 6px solid #d8af31;
+    border-radius: 18px;
+    background: #ffffff;
+    box-shadow: 0 8px 25px rgba(27, 43, 73, 0.05);
+}
+
+.highlight-icon,
+.value-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: #102f6d;
+    color: #f7d15a;
+    font-size: 25px;
+}
+
+.management-highlight h2 {
+    margin: 0 0 15px;
+    color: #26364a;
+    font-size: 32px;
+}
+
+.management-highlight p {
+    margin: 0;
+    color: #536074;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.management-values {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 22px;
+}
+
+.value-card {
+    padding: 30px 24px;
+    border: 1px solid #ead8a3;
+    border-radius: 18px;
+    background: #ffffff;
+    box-shadow: 0 8px 25px rgba(27, 43, 73, 0.05);
+    text-align: center;
+}
+
+.value-icon {
+    margin: 0 auto 18px;
+}
+
+.value-card h3 {
+    margin: 0 0 12px;
+    color: #102f6d;
+    font-size: 23px;
+}
+
+.value-card p {
+    margin: 0;
+    color: #536074;
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: left;
+}
+
+.management-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 45px;
+    padding: 30px 20px;
+    border-top: 1px solid #eadfc4;
+    text-align: center;
+}
+
+.footer-decoration {
+    color: #bd8c18;
+    font-size: 28px;
+}
+
+.management-footer p {
+    margin: 0;
+    color: #536074;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* ==========================================
+   WEBSITE FOOTER
+========================================== */
+
+.site-footer {
+    padding: 45px 20px;
+    background: #f7f7f7;
+    color: #465267;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 0;
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+.site-footer strong {
+    font-size: 24px;
+}
+
+.footer-social-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 28px;
+}
+
+.footer-social-links a {
+    color: #123d88;
+    font-size: 27px;
+    text-decoration: none;
+}
+
+.footer-social-links a:hover {
+    color: #bd8c18;
+}
+
+
+/* ==========================================
+   RESPONSIVE LAYOUT
+========================================== */
+
+@media (max-width: 900px) {
+
+    .header-container {
+        min-height: 85px;
+        gap: 15px;
+    }
+
+    .site-logo img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .main-navigation {
+        gap: 15px;
+    }
+
+    .main-navigation > a,
+    .dropdown-trigger {
+        font-size: 13px;
+    }
+
+    .management-content {
+        grid-template-columns: 1fr;
+    }
+
+    .management-values {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .header-container {
+        position: relative;
+        min-height: 75px;
+        flex-wrap: wrap;
+        padding: 8px 0;
+    }
+
+    .site-logo img {
+        width: 62px;
+        height: 62px;
+    }
+
+    .mobile-menu-toggle {
+        display: block;
+    }
+
+    .main-navigation {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        width: 100%;
+        padding: 10px 0;
+        border-top: 1px solid #eee2c4;
+    }
+
+    .main-navigation.is-open {
+        display: flex;
+    }
+
+    .main-navigation > a,
+    .dropdown-trigger {
+        display: flex;
+        width: 100%;
+        padding: 13px 10px;
+        font-size: 15px;
+    }
+
+    .navigation-dropdown {
+        width: 100%;
+    }
+
+    .dropdown-menu {
+        position: static;
+        width: 100%;
+        box-shadow: none;
+    }
+
+    .gold-rate-bar {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px 0;
+        padding: 12px 5px;
+    }
+
+    .gold-rate-item {
+        padding: 6px;
+    }
+
+    .gold-rate-item:nth-child(2) {
+        border-right: 0;
+    }
+
+    .gold-rate-item strong {
+        font-size: 13px;
+    }
+
+    .rate-label {
+        font-size: 11px;
+    }
+
+    .about-hero-image {
+        width: 100%;
+        height: auto;
+    }
+
+    .management-section {
+        padding: 45px 15px;
+    }
+
+    .management-header {
+        margin-bottom: 35px;
+    }
+
+    .section-tag {
+        padding: 11px 20px;
+        font-size: 12px;
+        letter-spacing: 1.5px;
+    }
+
+    .management-header h1 {
+        font-size: 30px;
+    }
+
+    .management-intro {
+        font-size: 16px;
+    }
+
+    .management-highlight {
+        gap: 15px;
+        padding: 22px 18px;
+    }
+
+    .highlight-icon,
+    .value-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+    }
+
+    .management-highlight h2 {
+        font-size: 23px;
+    }
+
+    .management-highlight p {
+        font-size: 15px;
+    }
+
+    .management-details > p {
+        padding: 20px;
+        font-size: 15px;
+        line-height: 1.8;
+        text-align: left;
+    }
+
+    .management-values {
+        grid-template-columns: 1fr;
+    }
+
+    .value-card {
+        padding: 25px 20px;
+    }
+
+    .management-footer {
+        flex-direction: column;
+        margin-top: 25px;
+    }
+
+    .footer-social-links {
+        gap: 30px;
+    }
+
+}
+
+
+/* ==========================================
+   REDUCE UNWANTED IMAGE GAPS
+========================================== */
+
+.about-hero + main {
+    margin-top: 0;
+}
+
+.about-hero img {
+    vertical-align: middle;
+}

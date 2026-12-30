@@ -1,0 +1,296 @@
+/* =========================
+   Gold & Silver Rates Bar
+========================= */
+.rate-bar {
+    width: 100%;
+
+    background: linear-gradient(90deg, #082C7A, #0D47A1, #082C7A);
+
+    border-top: 2px solid #D4AF37;
+    border-bottom: 2px solid #D4AF37;
+
+    padding: 8px 20px;
+
+    box-sizing: border-box;
+}
+.rate-container {
+    max-width: 1400px;
+
+    margin: 0 auto;
+
+    display: flex;
+
+    justify-content: space-evenly;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+}
+
+.rate-item {
+    text-align: center;
+
+    min-width: 140px;
+}
+
+.rate-item .label {
+    display: block;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    color: #ffd700;
+
+    margin-bottom: 2px;
+}
+.rate-item .value {
+    display: block;
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffffff;
+    text-shadow: 0 1px 4px rgba(0,0,0,0.5);
+}
+
+.divider {
+    width: 1px;
+    height: 30px;
+    background: rgba(212, 175, 55, 0.45);
+}
+
+.rate-disclaimer {
+    display: none;
+}
+
+/* =========================
+   Tablet
+========================= */
+
+@media (max-width: 992px) {
+
+    .rate-container {
+        gap: 15px;
+    }
+
+    .rate-item {
+        min-width: 140px;
+    }
+
+    .rate-item .value {
+        font-size: 21px;
+    }
+
+    .divider {
+        height: 40px;
+    }
+}
+
+
+/* =========================
+   Mobile
+========================= */
+
+@media (max-width: 768px) {
+
+    .rate-bar {
+        padding: 8px 10px;
+    }
+
+    .rate-container {
+
+        display: grid;
+
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 8px;
+    }
+
+    .rate-item {
+
+        min-width: auto;
+    }
+
+    .rate-item .label {
+
+        font-size: 11px;
+    }
+
+   .rate-item .value {
+
+    display: block;
+
+    font-size: 22px;
+
+    font-weight: 700;
+
+    color: #ffffff;
+
+    text-shadow: 0 1px 4px rgba(0,0,0,0.5);
+}
+
+    .divider {
+        display: none;
+    }
+}
+
+/* =========================
+   Small Mobile
+========================= */
+
+@media (max-width: 480px) {
+
+    .rate-container {
+
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 10px;
+    }
+
+    .rate-item .label {
+
+        font-size: 11px;
+    }
+
+    .rate-item .value {
+
+        font-size: 16px;
+    }
+}
+.desktop-topbar,
+.mobile-topbar {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    width: 100% !important;
+    transform: none !important;
+}/* Menu text and icons: royal navy */
+.desktop-menu a,
+.desktop-menu .submenu a,
+.mobile-menu a,
+.mobile-menu .submenu a,
+.desktop-menu a i,
+.desktop-menu .submenu a i,
+.mobile-menu a i,
+.mobile-menu .submenu a i {
+    color: #0b2f8a !important;
+    transition: color 0.25s ease;
+}
+
+/* Hover: gold for text and icons */
+.desktop-menu a:hover,
+.desktop-menu .submenu a:hover,
+.mobile-menu a:hover,
+.mobile-menu .submenu a:hover,
+.desktop-menu a:hover i,
+.desktop-menu .submenu a:hover i,
+.mobile-menu a:hover i,
+.mobile-menu .submenu a:hover i {
+    color: #d4a017 !important;
+}
+.social-icons a.linkedin i {
+    color: #0a66c2;
+}.desktop-menu .submenu,
+.mobile-menu .submenu {
+    min-width: 240px;
+}
+.desktop-menu .submenu a {
+    white-space: nowrap;
+}/* Custom jewellery icons (follow the menu text colour) */
+.jicon {
+    display: inline-block;
+    width: 1.15em;
+    height: 1.15em;
+    vertical-align: -0.2em;
+    background-color: currentColor;
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    mask-position: center;
+    -webkit-mask-size: contain;
+    mask-size: contain;
+}
+
+.ji-rope {
+    -webkit-mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><path d='M3 9c3-4 6 4 9 0s6 4 9 0'/><path d='M3 15c3-4 6 4 9 0s6 4 9 0'/></svg>");
+    mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><path d='M3 9c3-4 6 4 9 0s6 4 9 0'/><path d='M3 15c3-4 6 4 9 0s6 4 9 0'/></svg>");
+}
+
+.ji-pendant {
+    -webkit-mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='3.5' r='1.8'/><path d='M12 5.3v3'/><circle cx='12' cy='15' r='6.5'/><circle cx='12' cy='15' r='2.5'/></svg>");
+    mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='3.5' r='1.8'/><path d='M12 5.3v3'/><circle cx='12' cy='15' r='6.5'/><circle cx='12' cy='15' r='2.5'/></svg>");
+}
+
+.ji-haram {
+    -webkit-mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><path d='M4 3c0 9 3 13 8 13s8-4 8-13'/><path d='M12 16l-2.5 3.5 2.5 3.5 2.5-3.5z'/></svg>");
+    mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><path d='M4 3c0 9 3 13 8 13s8-4 8-13'/><path d='M12 16l-2.5 3.5 2.5 3.5 2.5-3.5z'/></svg>");
+}
+
+.ji-chain {
+    -webkit-mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='1.5' y='3.5' width='10' height='6' rx='3' transform='rotate(45 6.5 6.5)'/><rect x='7' y='9' width='10' height='6' rx='3' transform='rotate(45 12 12)'/><rect x='12.5' y='14.5' width='10' height='6' rx='3' transform='rotate(45 17.5 17.5)'/></svg>");
+    mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='1.5' y='3.5' width='10' height='6' rx='3' transform='rotate(45 6.5 6.5)'/><rect x='7' y='9' width='10' height='6' rx='3' transform='rotate(45 12 12)'/><rect x='12.5' y='14.5' width='10' height='6' rx='3' transform='rotate(45 17.5 17.5)'/></svg>");
+}
+
+.ji-ring {
+    -webkit-mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='15.5' r='6'/><path d='M9 6l1.5-3h3L15 6l-3 3.5z'/></svg>");
+    mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='15.5' r='6'/><path d='M9 6l1.5-3h3L15 6l-3 3.5z'/></svg>");
+}
+
+.ji-bangle {
+    -webkit-mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='12' cy='12' rx='10' ry='7.5'/><ellipse cx='12' cy='12' rx='6' ry='3.8'/></svg>");
+    mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='12' cy='12' rx='10' ry='7.5'/><ellipse cx='12' cy='12' rx='6' ry='3.8'/></svg>");
+}
+
+.ji-choker {
+    -webkit-mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><path d='M2.5 5c2 9 17 9 19 0'/><path d='M12 13.5l-2.2 3.2 2.2 3.3 2.2-3.3z'/></svg>");
+    mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><path d='M2.5 5c2 9 17 9 19 0'/><path d='M12 13.5l-2.2 3.2 2.2 3.3 2.2-3.3z'/></svg>");
+}
+
+.ji-earring {
+    -webkit-mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='3.5' r='1.8'/><path d='M12 5.3v3.2'/><path d='M12 8.5c-4.5 4.5-4.5 9 0 13 4.5-4 4.5-8.5 0-13z'/></svg>");
+    mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='3.5' r='1.8'/><path d='M12 5.3v3.2'/><path d='M12 8.5c-4.5 4.5-4.5 9 0 13 4.5-4 4.5-8.5 0-13z'/></svg>");
+}
+
+.ji-bracelet {
+    -webkit-mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='black' stroke='black' stroke-width='1.6' stroke-linecap='round'><ellipse cx='12' cy='12' rx='9.5' ry='9.5' fill='none'/><circle cx='12' cy='2.5' r='2.2'/><circle cx='21.5' cy='12' r='2.2'/><circle cx='12' cy='21.5' r='2.2'/><circle cx='2.5' cy='12' r='2.2'/><circle cx='18.7' cy='5.3' r='1.8'/><circle cx='18.7' cy='18.7' r='1.8'/><circle cx='5.3' cy='18.7' r='1.8'/><circle cx='5.3' cy='5.3' r='1.8'/></svg>");
+    mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='black' stroke='black' stroke-width='1.6' stroke-linecap='round'><ellipse cx='12' cy='12' rx='9.5' ry='9.5' fill='none'/><circle cx='12' cy='2.5' r='2.2'/><circle cx='21.5' cy='12' r='2.2'/><circle cx='12' cy='21.5' r='2.2'/><circle cx='2.5' cy='12' r='2.2'/><circle cx='18.7' cy='5.3' r='1.8'/><circle cx='18.7' cy='18.7' r='1.8'/><circle cx='5.3' cy='18.7' r='1.8'/><circle cx='5.3' cy='5.3' r='1.8'/></svg>");
+}.social-icons a.google i {
+    background: linear-gradient(45deg, #4285f4 0%, #34a853 35%, #fbbc05 65%, #ea4335 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}.social-icons a.linkedin {
+    transition: all 0.3s ease;
+}
+
+.social-icons a.linkedin:hover {
+    background: #0a66c2;
+    box-shadow: 0 8px 22px rgba(10, 102, 194, 0.45);
+}
+
+.social-icons a.linkedin:hover i {
+    color: #ffffff;
+}
+.social-icons a.rateus i {
+    background: linear-gradient(45deg, #4285f4 0%, #34a853 35%, #fbbc05 65%, #ea4335 100%) !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    color: transparent !important;
+}
+
+.social-icons a.rateus:hover {
+    background: #ffffff !important;
+    box-shadow: 0 8px 22px rgba(66, 133, 244, 0.45);
+}.social-icons a.rateus .g-logo {
+    width: 34px;
+    height: 34px;
+}
+
+.social-icons a.rateus:hover {
+    background: #ffffff !important;
+    box-shadow: 0 8px 22px rgba(66, 244, 137, 0.5), 0 0 0 3px rgba(251, 188, 5, 0.35);
+}

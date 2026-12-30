@@ -1,0 +1,99 @@
+/* ==========================================================
+   Smjgold - effects.css
+   Animations for every page. Safe to remove: delete this file
+   and the <link> line, and the site goes back to normal.
+   ========================================================== */
+
+html{scroll-behavior:smooth}
+
+/* ---------- page opens with a soft fade ---------- */
+body{animation:fxPage .7s ease-out both}
+@keyframes fxPage{from{opacity:0}to{opacity:1}}
+
+/* ---------- logo ---------- */
+.logo{transition:transform .35s ease,filter .35s ease}
+.logo:hover{transform:scale(1.06);filter:drop-shadow(0 4px 10px rgba(212,160,23,.55))}
+
+/* ---------- hero banner: fade/zoom in, then a very slow drift ---------- */
+.hero{overflow:hidden}
+.hero img{animation:fxHero 1.2s ease-out both,fxDrift 18s ease-in-out 1.2s infinite alternate}
+@keyframes fxHero{from{opacity:0;transform:scale(1.07)}to{opacity:1;transform:scale(1)}}
+@keyframes fxDrift{from{transform:scale(1)}to{transform:scale(1.045)}}
+
+/* ---------- rate bar: moving gold line ---------- */
+.rate-bar{position:relative}
+.rate-bar::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;
+  background:linear-gradient(90deg,transparent,#d4a017,#f5d76e,#d4a017,transparent);
+  background-size:200% 100%;animation:fxLine 4s linear infinite}
+@keyframes fxLine{from{background-position:200% 0}to{background-position:-200% 0}}
+
+/* ---------- menu: gold underline slides in, dropdown fades in ---------- */
+.desktop-menu>ul>li>a{position:relative}
+.desktop-menu>ul>li>a::after{content:"";position:absolute;left:10%;right:10%;bottom:-2px;height:2px;
+  background:#d4a017;transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+.desktop-menu>ul>li:hover>a::after{transform:scaleX(1)}
+.desktop-menu .dropdown:hover>.submenu{animation:fxFade .25s ease-out}
+@keyframes fxFade{from{opacity:0}to{opacity:1}}
+
+/* ---------- headings: gold underline grows ---------- */
+main h1::after{content:"";display:block;width:0;height:3px;border-radius:3px;margin:12px auto 0;
+  background:linear-gradient(90deg,#d4a017,#f5d76e);animation:fxGrow 1s .5s ease-out forwards}
+@keyframes fxGrow{to{width:90px}}
+
+/* ---------- buttons: lift and shine ---------- */
+[class*="btn"]:not(.menu-toggle):not(.smj-del),
+[class*="cta"] a,
+form button[type="submit"]{position:relative;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease}
+[class*="btn"]:not(.menu-toggle):not(.smj-del):hover,
+[class*="cta"] a:hover,
+form button[type="submit"]:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(11,47,138,.28)}
+[class*="btn"]:not(.menu-toggle):not(.smj-del)::before,
+[class*="cta"] a::before,
+form button[type="submit"]::before{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;
+  background:linear-gradient(120deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);
+  pointer-events:none}
+[class*="btn"]:not(.menu-toggle):not(.smj-del):hover::before,
+[class*="cta"] a:hover::before,
+form button[type="submit"]:hover::before{left:130%;transition:left .7s ease}
+
+/* ---------- cards and gallery pictures ---------- */
+[class*="card"]{transition:transform .3s ease,box-shadow .3s ease}
+[class*="card"]:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(11,47,138,.18)}
+.smj-flip:hover{transform:none;box-shadow:none}
+.gallery-grid img,.live-gallery img{transition:transform .35s ease,box-shadow .35s ease}
+.gallery-grid img:hover,.live-gallery img:hover{transform:translateY(-6px) scale(1.02);
+  box-shadow:0 16px 32px rgba(212,160,23,.38)}
+
+/* ---------- footer social icons bounce ---------- */
+.social-icons a{display:inline-block;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+.social-icons a:hover{transform:translateY(-6px) scale(1.2)}
+
+/* ---------- floating contact button: soft gold pulse ---------- */
+.contact-button{border-radius:50%;animation:fxPulse 2.6s infinite}
+@keyframes fxPulse{
+  0%{box-shadow:0 0 0 0 rgba(212,160,23,.55)}
+  70%{box-shadow:0 0 0 18px rgba(212,160,23,0)}
+  100%{box-shadow:0 0 0 0 rgba(212,160,23,0)}}
+
+/* ---------- scroll reveal (classes are added by effects.js) ---------- */
+.fx-reveal{opacity:0 !important;transform:translateY(30px) !important;
+  transition:opacity .7s ease,transform .7s ease !important}
+.fx-reveal.fx-in{opacity:1 !important;transform:none !important}
+
+/* ---------- scroll progress bar + back to top ---------- */
+#fxProgress{position:fixed;top:0;left:0;right:0;height:3px;z-index:99998;pointer-events:none;
+  background:linear-gradient(90deg,#0b2f8a,#d4a017);transform:scaleX(0);transform-origin:left}
+#fxTop{position:fixed;left:18px;bottom:18px;width:46px;height:46px;border:0;border-radius:50%;
+  background:#0b2f8a;color:#fff;font-size:20px;line-height:46px;padding:0;cursor:pointer;z-index:9998;
+  box-shadow:0 6px 16px rgba(0,0,0,.3);opacity:0;transform:translateY(20px);pointer-events:none;
+  transition:opacity .3s ease,transform .3s ease,background .25s ease}
+#fxTop.show{opacity:1;transform:none;pointer-events:auto}
+#fxTop:hover{background:#d4a017}
+
+/* ---------- people who prefer less motion ---------- */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  body,.hero img,.rate-bar::after,main h1::after,.contact-button{animation:none !important}
+  main h1::after{width:90px}
+  .fx-reveal{opacity:1 !important;transform:none !important}
+}

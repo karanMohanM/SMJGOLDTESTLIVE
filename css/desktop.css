@@ -1,0 +1,521 @@
+/* ==========================================
+   Shiva Mahajothi Jewellers
+   desktop.css
+   Desktop Version (769px and above)
+========================================== */
+
+/* ---------- Reset ---------- */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#ffffff;
+    color:#333;
+    line-height:1.7;
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.desktop-topbar{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:15px 25px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:#ffffff;
+
+    border-bottom:1px solid #e5e5e5;
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+}
+
+/* ==========================================
+   LOGO
+========================================== */
+
+.logo{
+    width:90px;
+    height:auto;
+}
+
+
+/* ==========================================
+   HAMBURGER
+========================================== */
+
+.menu-toggle{
+
+    display:none;
+
+}
+
+/* ==========================================
+   HIDE MOBILE MENU
+========================================== */
+
+.mobile-menu{
+
+    display:none;
+
+}
+
+/* ==========================================
+   DESKTOP MENU
+========================================== */
+.desktop-topbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:15px 40px;
+    background:#fff;
+}
+
+.desktop-menu{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.desktop-menu ul{
+    display:flex;
+    align-items:center;
+    gap:40px;
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+
+
+.desktop-menu li{
+
+    position:relative;
+
+}
+
+.desktop-menu a{
+    text-decoration:none;
+    font-size:18px;
+    color:#333;
+    font-weight:500;
+}
+
+.desktop-menu a:hover{
+
+    color:#d46a00;
+
+}
+
+/* ==========================================
+   DROPDOWN
+========================================== */
+
+/* Desktop Dropdown */
+
+.desktop-menu .submenu{
+
+    display:none;
+
+    position:absolute;
+
+    top:100%;
+
+    left:0;
+
+    width:220px;
+
+    background:#fff;
+
+    list-style:none;
+
+    padding:0;
+
+    margin:0;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.15);
+
+}
+
+.desktop-menu .dropdown:hover > .submenu{
+
+    display:block;
+
+}
+
+.desktop-menu .submenu li{
+
+    display:block;
+
+    width:100%;
+
+}
+
+.desktop-menu .submenu a{
+
+    display:block;
+
+    padding:12px 18px;
+
+}
+
+/* ==========================================
+   HERO
+========================================== */
+.hero {
+    padding-top: 5px;
+    padding-bottom: 5px;
+    
+}
+
+.hero img{
+
+    width:100%;
+
+    display:block;
+
+}
+
+/* ==========================================
+   CONTENT
+========================================== */
+
+main{
+
+    max-width:900px;
+
+    margin:40px auto;
+
+    padding:0 20px;
+
+}
+
+section{
+
+    margin-bottom:40px;
+
+}
+
+h2{
+
+    font-size:32px;
+
+    margin-bottom:15px;
+
+    color:#222;
+
+}
+
+p{
+
+    font-size:19px;
+
+    text-align:justify;
+
+}
+
+
+/* ==============================
+   Footer
+============================== */
+
+footer {
+
+    background: #f8f8f8;
+
+    padding: 50px 20px;
+
+    text-align: center;
+}
+
+.footer-container {
+
+    max-width: 1200px;
+
+    margin: auto;
+}
+
+.footer-container p {
+
+    font-size: 2rem;
+
+    color: #444;
+
+    margin-bottom: 40px;
+}
+.copyright {
+    text-align: center;
+    line-height: 1.6;
+    margin: 0 auto;
+}
+/* ==============================
+   Social Icons
+============================== */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.social-icons a {
+
+    width: 90px;
+
+    height: 90px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-decoration: none;
+
+    font-size: 42px;
+
+    transition: all 0.3s ease;
+}
+
+/* Facebook */
+
+.social-icons .facebook {
+
+    color: #0866FF;
+}
+
+.social-icons .facebook:hover {
+
+    background: #1877f2;
+
+    color: white;
+
+    transform: translateY(-8px) scale(1.1);
+}
+
+/* WhatsApp */
+
+.social-icons .whatsapp {
+
+    color: #25D366;
+}
+
+.social-icons .whatsapp:hover {
+
+    background: #25d366;
+
+    color: white;
+
+    transform: translateY(-8px) scale(1.1);
+}
+
+/* Instagram */
+
+.social-icons .instagram {
+
+    color: #FF0069;
+}
+
+.social-icons .instagram:hover {
+
+    background: linear-gradient(
+        45deg,
+        #f58529,
+        #dd2a7b,
+        #8134af,
+        #515bd4
+    );
+
+    color: white;
+
+    transform: translateY(-8px) scale(1.1);
+}
+
+/* YouTube */
+
+.social-icons .youtube{
+
+    color:#FF0000;
+}
+
+.social-icons .youtube:hover{
+
+    background:#FF0000;
+
+    color:#ffffff;
+
+    transform:translateY(-8px) scale(1.1);
+
+    box-shadow:0 10px 25px rgba(255,0,0,0.35);
+}
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .footer-container p {
+
+        font-size: 1.4rem;
+    }
+
+    .social-icons {
+
+        gap: 20px;
+    }
+
+    .social-icons a {
+
+        width: 70px;
+
+        height: 70px;
+
+        font-size: 32px;
+    }
+}
+
+/* Default icon color */
+nav ul li a i {
+    color: #333;
+    transition: color 0.3s ease;
+}
+
+/* Hover icon color */
+nav ul li a:hover i {
+    color: #d4af37;
+}
+
+.floating-contact {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 9999;
+}
+
+/* Circular logo button */
+
+.contact-button {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.contact-button img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Contact panel */
+
+.contact-panel {
+    position: absolute;
+    right: 85px;
+    bottom: 0;
+
+    width: 220px;
+
+    background: white;
+    border-radius: 12px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateX(20px);
+
+    transition: all 0.3s ease;
+}
+
+/* Open on hover */
+
+.floating-contact:hover .contact-panel {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+}
+
+.contact-item {
+    display: block;
+
+    padding: 14px 18px;
+
+    text-decoration: none;
+
+    color: #333;
+
+    font-size: 15px;
+
+    border-bottom: 1px solid #eee;
+
+    transition: 0.3s;
+}
+
+.contact-item:last-child {
+    border-bottom: none;
+}
+
+.contact-item:hover {
+    background: #f4f4f4;
+}
+.contact-panel.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+}
+/* ==========================================
+   DESKTOP ONLY
+========================================== */
+@media screen and (min-width: 769px) {
+
+    .mobile-topbar{
+        display:none;
+    }
+
+    .mobile-menu{
+        display:none !important;
+    }
+
+    .menu-toggle{
+        display:none !important;
+    }
+
+    .desktop-menu{
+        display:flex !important;
+    }
+
+    .desktop-topbar{
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        padding:15px 40px;
+        background:#fff;
+    }
+
+}

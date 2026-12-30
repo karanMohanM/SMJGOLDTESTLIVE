@@ -1,0 +1,199 @@
+/* ==========================================
+   Shiva Mahajothi Jewellers
+   Bracelets Gallery
+========================================== */
+
+.gallery-section {
+    padding: 80px 20px;
+    background: #fffdf8;
+}
+
+/* ==========================================
+   Container
+========================================== */
+
+.gallery-container {
+    max-width: 1300px;
+    margin: auto;
+    text-align: center;
+}
+
+/* ==========================================
+   Heading
+========================================== */
+
+.gallery-container h1 {
+    font-size: 3rem;
+    color: #0b2341;
+    margin-bottom: 15px;
+}
+
+.gallery-subtitle {
+    max-width: 850px;
+    margin: 0 auto 25px;
+    color: #666;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+/* "Showing N Beautiful Designs" pill */
+.gallery-status {
+    display: inline-block;
+    padding: 8px 22px;
+    margin-bottom: 40px;
+    background: linear-gradient(135deg, #0b2341, #d4af37);
+    color: #ffffff;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.gallery-status:empty {
+    display: none;
+}
+
+/* ==========================================
+   Gallery
+========================================== */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 22px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 18px;
+    background: #ffffff;
+    cursor: pointer;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, .12);
+    transition: all .35s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, .18);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+    transition: transform .35s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+/* ==========================================
+   Full Screen Viewer
+========================================== */
+
+.gallery-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .95);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999;
+    cursor: zoom-out;
+    padding: 20px;
+}
+
+.gallery-modal.active {
+    display: flex;
+}
+
+#gallery-modal-image {
+    max-width: 95%;
+    max-height: 95vh;
+    border-radius: 12px;
+    box-shadow: 0 0 35px rgba(255, 255, 255, .15);
+    animation: galleryZoom .3s ease;
+}
+
+@keyframes galleryZoom {
+    from {
+        transform: scale(.80);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* ==========================================
+   Tablet
+========================================== */
+
+@media (max-width: 992px) {
+
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .gallery-item img {
+        height: 250px;
+    }
+
+}
+
+/* ==========================================
+   Mobile
+========================================== */
+
+@media (max-width: 768px) {
+
+    .gallery-section {
+        padding: 60px 15px;
+    }
+
+    .gallery-container h1 {
+        font-size: 2rem;
+    }
+
+    .gallery-subtitle {
+        font-size: .95rem;
+        margin-bottom: 20px;
+    }
+
+    .gallery-status {
+        margin-bottom: 30px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+
+    .gallery-item {
+        border-radius: 12px;
+    }
+
+    .gallery-item img {
+        height: 180px;
+    }
+
+}
+
+/* ==========================================
+   Small Mobile
+========================================== */
+
+@media (max-width: 480px) {
+
+    .gallery-grid {
+        gap: 10px;
+    }
+
+    .gallery-item img {
+        height: 160px;
+    }
+
+}
