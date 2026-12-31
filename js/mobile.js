@@ -6,10 +6,24 @@
 (function () {
     "use strict";
 
+    // Some pages load this file twice (once in the HTML and once from
+    // common.js). Running twice made the menu open and close again at once,
+    // so the second copy stops here.
+    if (window.__smjMobileMenu) return;
+    window.__smjMobileMenu = true;
+
     function init() {
 
+        // Stop the blue "text selected" box when the hamburger is tapped
+        const style = document.createElement("style");
+        style.textContent =
+            ".menu-toggle{-webkit-user-select:none;user-select:none;" +
+            "-webkit-tap-highlight-color:transparent;touch-action:manipulation;}";
+        document.head.appendChild(style);
+
         // ----- Mobile menu -----
-        const menuToggle = document.querySelector(".menu-toggle");
+        const menuToggle = document.querySelector(".mobile-topbar .menu-toggle") ||
+                           document.querySelector(".menu-toggle");
         const menuWrapper = document.getElementById("menuWrapper");
 
         if (menuToggle && menuWrapper) {
