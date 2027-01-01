@@ -8,16 +8,10 @@
     const note = document.querySelector(".smj-flip-note");
     if (note) note.textContent = "Tap the card to flip";
 
-    const hint = document.createElement("span");
-    hint.className = "smj-flip-hint";
-    hint.textContent = "Tap to flip \u21BB";
-    card.appendChild(hint);
-
     function turn() {
         card.classList.toggle("flipped");
         const back = card.classList.contains("flipped");
         card.setAttribute("aria-pressed", back);
-        hint.textContent = back ? "Tap to flip back \u21BB" : "Tap to flip \u21BB";
     }
 
     // Listen on the window, before any other script, so a tap on the card
